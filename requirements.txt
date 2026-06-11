@@ -1,0 +1,6 @@
+streamlit
+pandas
+openpyxl
+requests
+jinja2
+pyinstaller
